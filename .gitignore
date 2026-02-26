@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# PyTorch models
+*.pt
+*.pth
+*.ckpt
+
+# Dataset (لو حجمه كبير)
+dataset/
+data/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Google Colab
+/content/
+
+# Matplotlib cache
+.matplotlib/
+
+# Temporary files
+*.tmp
+*.temp
